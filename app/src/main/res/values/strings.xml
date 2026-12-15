@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Vibe Player</string>
+    <string name="permission_title">Full Storage Access</string>
+    <string name="permission_subtitle">Vibe Player needs All Files Access to display parent and child video folders from storage root and let you delete, rename, or move files directly inside the app.</string>
+    <string name="permission_grant_button">Allow Access to Manage Files</string>
+    <string name="permission_recheck_button">I Already Granted Access</string>
+    <string name="permission_denied_hint">Enable "Allow access to manage all files" for Vibe Player in system settings, then return here.</string>
+    <string name="storage_root_label">Internal Storage</string>
+    <string name="empty_storage_title">No Videos Found</string>
+    <string name="empty_storage_subtitle">No video files were found in storage. Add videos or play a Network Stream from the top bar.</string>
+    <string name="network_stream_title">Network Stream</string>
+    <string name="settings_title">Settings</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search folders and videos</string>
+    <string name="cd_sort">Sort items</string>
+    <string name="cd_network_stream">Open network stream</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_resume_last">Resume last played video</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_lock_screen">Lock player controls</string>
+    <string name="cd_unlock_screen">Unlock player controls</string>
+    <string name="cd_rotate_screen">Rotate screen orientation</string>
+    <string name="cd_aspect_ratio">Change video aspect ratio</string>
+    <string name="cd_audio_tracks">Audio tracks and equalizer</string>
+    <string name="cd_subtitles">Subtitle settings and tracks</string>
+    <string name="cd_next_video">Next video</string>
+    <string name="cd_previous_video">Previous video</string>
+    <string name="cd_rewind">Rewind video</string>
+    <string name="cd_forward">Fast forward video</string>
+</resources>
