@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Vibe Player — Pure AMOLED Video Player">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141414" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fadeH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="20%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fadeV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="22%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="78%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure AMOLED #000000 Canvas -->
+  <rect width="1200" height="360" rx="20" fill="#000000"/>
+  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#fadeH)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#fadeV)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="19.25" fill="none" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Subtle corner registration ticks (Swiss Minimalism) -->
+  <g stroke="#444444" stroke-width="1.2">
+    <path d="M28 44 V28 H44"/>
+    <path d="M1172 44 V28 H1156"/>
+    <path d="M28 316 V332 H44"/>
+    <path d="M1172 316 V332 H1156"/>
+  </g>
+
+  <!-- Minimal top status labels -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#666666" letter-spacing="2">
+    <text x="52" y="42">OLED // #000000</text>
+    <text x="1148" y="42" text-anchor="end">MEDIA3 · HW / HW+ / SW</text>
+  </g>
+
+  <!-- Decorative side soundwave bars (Left) -->
+  <g fill="#2A2A2A">
+    <rect x="92"  y="174" width="3" height="12" rx="1.5"/>
+    <rect x="104" y="164" width="3" height="32" rx="1.5"/>
+    <rect x="116" y="150" width="3" height="60" rx="1.5"/>
+    <rect x="128" y="160" width="3" height="40" rx="1.5"/>
+    <rect x="140" y="138" width="3" height="84" rx="1.5" fill="#555555"/>
+    <rect x="152" y="156" width="3" height="48" rx="1.5"/>
+    <rect x="164" y="168" width="3" height="24" rx="1.5"/>
+    <rect x="176" y="175" width="3" height="10" rx="1.5"/>
+  </g>
+
+  <!-- Decorative side soundwave bars (Right) -->
+  <g fill="#2A2A2A">
+    <rect x="1021" y="175" width="3" height="10" rx="1.5"/>
+    <rect x="1033" y="168" width="3" height="24" rx="1.5"/>
+    <rect x="1045" y="156" width="3" height="48" rx="1.5"/>
+    <rect x="1057" y="138" width="3" height="84" rx="1.5" fill="#555555"/>
+    <rect x="1069" y="160" width="3" height="40" rx="1.5"/>
+    <rect x="1081" y="150" width="3" height="60" rx="1.5"/>
+    <rect x="1093" y="164" width="3" height="32" rx="1.5"/>
+    <rect x="1105" y="174" width="3" height="12" rx="1.5"/>
+  </g>
+
+  <!-- Central Emblem + Title Lockup -->
+  <g transform="translate(274, 114)">
+    <!-- Minimalist Rounded Square Frame with Crisp Pure White Play Mark -->
+    <rect x="0" y="0" width="108" height="108" rx="26" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M44 33 L78 54 L44 75 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <g transform="translate(418, 166)">
+    <text x="0" y="0" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="68" font-weight="700" fill="#FFFFFF" letter-spacing="-2">
+      Vibe Player
+    </text>
+    <text x="3" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="400" fill="#9A9A9A" letter-spacing="0.4">
+      Pure AMOLED monochrome video player with full MX-class control.
+    </text>
+  </g>
+
+  <!-- Minimal Pill Spec Strip -->
+  <g transform="translate(421, 224)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#E6E6E6" letter-spacing="0.8">
+    <rect x="0" y="0" width="108" height="24" rx="5" fill="#0A0A0A" stroke="#2C2C2C" stroke-width="1"/>
+    <text x="54" y="16" text-anchor="middle">200% BOOST</text>
+
+    <rect x="118" y="0" width="112" height="24" rx="5" fill="#0A0A0A" stroke="#2C2C2C" stroke-width="1"/>
+    <text x="174" y="16" text-anchor="middle">ROOT FOLDERS</text>
+
+    <rect x="240" y="0" width="118" height="24" rx="5" fill="#0A0A0A" stroke="#2C2C2C" stroke-width="1"/>
+    <text x="299" y="16" text-anchor="middle">LIVE SUB SYNC</text>
+
+    <rect x="368" y="0" width="136" height="24" rx="5" fill="#0A0A0A" stroke="#2C2C2C" stroke-width="1"/>
+    <text x="436" y="16" text-anchor="middle">HLS · DASH · RTSP</text>
+  </g>
+
+  <!-- Minimal timeline scrub motif at bottom -->
+  <g transform="translate(52, 316)">
+    <text x="0" y="6" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#FFFFFF">01:24:09</text>
+    <line x1="76" y1="2" x2="1016" y2="2" stroke="#1F1F1F" stroke-width="2" stroke-linecap="round"/>
+    <line x1="76" y1="2" x2="546" y2="2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <!-- A-B Repeat Markers -->
+    <line x1="360" y1="-5" x2="360" y2="9" stroke="#FFFFFF" stroke-width="2"/>
+    <line x1="680" y1="-5" x2="680" y2="9" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="546" cy="2" r="5" fill="#FFFFFF"/>
+    <text x="1096" y="6" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#666666">02:18:45</text>
+  </g>
+</svg>
